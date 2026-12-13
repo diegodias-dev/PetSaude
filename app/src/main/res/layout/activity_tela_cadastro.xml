@@ -1,181 +1,230 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/branco"
-    android:orientation="vertical">
+    android:fillViewport="true">
 
-    <!-- CABEÇALHO -->
-
-    <TextView
-        android:id="@+id/txtTituloCadastro"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="100dp"
-        android:background="@color/verde_petsaude"
-        android:gravity="center"
-        android:text="Cadastrar vacina"
-        android:textColor="@color/branco"
-        android:textSize="26sp"
-        android:textStyle="bold" />
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
 
-    <!-- CONTEÚDO COM ROLAGEM -->
+        <!-- TÍTULO -->
 
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:fillViewport="true">
-
-        <LinearLayout
+        <TextView
+            android:id="@+id/txtTituloCadastro"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="24dp">
+            android:text="Cadastrar vacina"
+            android:textColor="@color/verde_petsaude"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Informações da vacina"
-                android:textColor="@color/texto_escuro"
-                android:textSize="22sp"
-                android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Preencha as informações abaixo"
+            android:textColor="@color/texto_secundario"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
 
-            <!-- NOME DO PET -->
+        <!-- INFORMAÇÕES DO ANIMAL -->
 
-            <com.google.android.material.textfield.TextInputLayout
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informações do animal"
+            android:textColor="@color/verde_petsaude"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- NOME DO TUTOR -->
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Nome do tutor"
+            app:boxStrokeColor="@color/verde_petsaude">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtNomeTutor"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:hint="Nome do pet"
-                app:boxStrokeColor="@color/verde_petsaude">
+                android:inputType="textPersonName|textCapWords"
+                android:maxLines="1" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/edtNomePet"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="textCapWords"
-                    android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-            </com.google.android.material.textfield.TextInputLayout>
+        <!-- NOME DO PET -->
 
-            <!-- NOME DA VACINA -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Nome do pet"
+            app:boxStrokeColor="@color/verde_petsaude">
 
-            <com.google.android.material.textfield.TextInputLayout
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtNomePet"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:hint="Nome da vacina"
-                app:boxStrokeColor="@color/verde_petsaude">
+                android:inputType="textCapWords"
+                android:maxLines="1" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/edtNomeVacina"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="textCapSentences"
-                    android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-            </com.google.android.material.textfield.TextInputLayout>
+        <!-- MICROCHIP -->
 
-            <!-- DATA DA APLICAÇÃO -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:hint="Código do microchip (opcional)"
+            app:boxStrokeColor="@color/verde_petsaude">
 
-            <com.google.android.material.textfield.TextInputLayout
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtMicrochip"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:hint="Data da aplicação"
-                app:boxStrokeColor="@color/verde_petsaude">
+                android:inputType="text"
+                android:maxLines="1" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/edtDataAplicacao"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:clickable="true"
-                    android:focusable="false"
-                    android:inputType="none"
-                    android:drawableEnd="@android:drawable/ic_menu_my_calendar" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-            </com.google.android.material.textfield.TextInputLayout>
+        <!-- INFORMAÇÕES DA VACINA -->
 
-            <!-- PRÓXIMA DOSE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informações da vacina"
+            android:textColor="@color/verde_petsaude"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
 
-            <com.google.android.material.textfield.TextInputLayout
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        <!-- NOME DA VACINA -->
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Nome da vacina"
+            app:boxStrokeColor="@color/verde_petsaude">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtNomeVacina"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:hint="Próxima dose"
-                app:boxStrokeColor="@color/verde_petsaude">
+                android:inputType="textCapSentences"
+                android:maxLines="1" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/edtProximaDose"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:clickable="true"
-                    android:focusable="false"
-                    android:inputType="none"
-                    android:drawableEnd="@android:drawable/ic_menu_my_calendar" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-            </com.google.android.material.textfield.TextInputLayout>
+        <!-- DATA DA APLICAÇÃO -->
 
-            <!-- OBSERVAÇÃO -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Data da aplicação"
+            app:boxStrokeColor="@color/verde_petsaude">
 
-            <com.google.android.material.textfield.TextInputLayout
-                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtDataAplicacao"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:hint="Observação (opcional)"
-                app:boxStrokeColor="@color/verde_petsaude">
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+                android:drawableEnd="@android:drawable/ic_menu_my_calendar" />
 
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/edtObservacao"
-                    android:layout_width="match_parent"
-                    android:layout_height="100dp"
-                    android:gravity="top"
-                    android:inputType="textMultiLine" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-            </com.google.android.material.textfield.TextInputLayout>
+        <!-- PRÓXIMA DOSE -->
 
-            <!-- BOTÃO SALVAR -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Próxima dose"
+            app:boxStrokeColor="@color/verde_petsaude">
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnSalvarVacina"
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtProximaDose"
                 android:layout_width="match_parent"
-                android:layout_height="60dp"
-                android:layout_marginTop="24dp"
-                android:text="Salvar vacina"
-                android:textAllCaps="false"
-                android:textColor="@color/branco"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                app:backgroundTint="@color/verde_petsaude"
-                app:cornerRadius="10dp" />
+                android:layout_height="wrap_content"
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+                android:drawableEnd="@android:drawable/ic_menu_my_calendar" />
 
-            <!-- BOTÃO VOLTAR -->
+        </com.google.android.material.textfield.TextInputLayout>
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnVoltar"
-                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        <!-- OBSERVAÇÃO -->
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:hint="Observação (opcional)"
+            app:boxStrokeColor="@color/verde_petsaude">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtObservacao"
                 android:layout_width="match_parent"
-                android:layout_height="60dp"
-                android:layout_marginTop="10dp"
-                android:text="Voltar"
-                android:textAllCaps="false"
-                android:textColor="@color/verde_petsaude"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                app:backgroundTint="@color/verde_claro_bg"
-                app:cornerRadius="10dp"
-                app:strokeColor="@color/verde_petsaude"
-                app:strokeWidth="1.5dp" />
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine|textCapSentences"
+                android:minLines="3"
+                android:gravity="top|start" />
 
-        </LinearLayout>
+        </com.google.android.material.textfield.TextInputLayout>
 
-    </ScrollView>
+        <!-- BOTÃO SALVAR -->
 
-</LinearLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSalvarVacina"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Salvar vacina"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="@color/branco"
+            app:backgroundTint="@color/verde_petsaude"
+            app:cornerRadius="12dp" />
+
+        <!-- BOTÃO VOLTAR -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVoltar"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:text="Voltar"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textColor="@color/verde_petsaude"
+            app:strokeColor="@color/verde_petsaude"
+            app:cornerRadius="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

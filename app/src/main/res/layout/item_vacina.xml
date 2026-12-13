@@ -3,10 +3,10 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="8dp"
-    android:background="@color/verde_claro_bg"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:background="@color/verde_claro_bg"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp">
 
     <TextView
         android:id="@+id/tvNomePetCard"
@@ -18,55 +18,93 @@
         android:textStyle="bold" />
 
     <TextView
+        android:id="@+id/tvNomeTutorCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tutor:"
+        android:textColor="@color/texto_escuro"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/tvMicrochipCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Microchip:"
+        android:textColor="@color/texto_secundario"
+        android:textSize="14sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#CCCCCC"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
         android:id="@+id/tvNomeVacinaCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="6dp"
-        android:text="Nome da vacina"
+        android:text="Vacina:"
         android:textColor="@color/texto_escuro"
-        android:textSize="18sp" />
+        android:textStyle="bold"
+        android:textSize="17sp" />
+
+    <TextView
+        android:id="@+id/tvDataAplicacaoCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aplicação:"
+        android:textColor="@color/texto_escuro"
+        android:textSize="14sp" />
 
     <TextView
         android:id="@+id/tvProximaDoseCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="6dp"
-        android:text="Próxima dose"
+        android:text="Próxima dose:"
+        android:textColor="@color/verde_petsaude"
+        android:textStyle="bold"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tvObservacaoCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Observação:"
         android:textColor="@color/texto_secundario"
-        android:textSize="16sp" />
+        android:textSize="14sp"
+        android:layout_marginTop="6dp" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
         android:gravity="end"
-        android:orientation="horizontal">
+        android:layout_marginTop="12dp">
 
         <TextView
             android:id="@+id/tvEditar"
             android:layout_width="wrap_content"
-            android:layout_height="48dp"
-            android:gravity="center"
-            android:padding="12dp"
-            android:clickable="true"
-            android:focusable="true"
+            android:layout_height="wrap_content"
             android:text="Editar"
             android:textColor="@color/verde_petsaude"
+            android:textStyle="bold"
             android:textSize="16sp"
-            android:textStyle="bold" />
+            android:padding="12dp"
+            android:clickable="true"
+            android:focusable="true" />
 
         <TextView
             android:id="@+id/tvExcluir"
             android:layout_width="wrap_content"
-            android:layout_height="48dp"
-            android:gravity="center"
-            android:padding="12dp"
-            android:clickable="true"
-            android:focusable="true"
+            android:layout_height="wrap_content"
             android:text="Excluir"
             android:textColor="#D32F2F"
+            android:textStyle="bold"
             android:textSize="16sp"
-            android:textStyle="bold" />
+            android:padding="12dp"
+            android:clickable="true"
+            android:focusable="true" />
 
     </LinearLayout>
 
