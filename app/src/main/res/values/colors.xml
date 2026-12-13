@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Cores PetSaude -->
+    <color name="verde_petsaude">#1E785A</color>
+    <color name="verde_claro_bg">#EBF5F0</color>
+    <color name="borda_cinza">#D9E2DD</color>
+    <color name="texto_escuro">#1F2924</color>
+    <color name="texto_secundario">#6B726E</color>
+    <color name="vermelho_excluir">#C62828</color>
+    <color name="branco">#FFFFFF</color>
+
+
+</resources>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/branco"
+    android:orientation="vertical">
+
+    <!-- CABEÇALHO -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@color/verde_petsaude"
+        android:gravity="center"
+        android:text="Minhas vacinas"
+        android:textColor="@color/branco"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vacinas cadastradas"
+            android:textColor="@color/texto_escuro"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Acompanhe as vacinas do seu pet"
+            android:textColor="@color/texto_secundario"
+            android:textSize="16sp" />
+
+        <!-- MENSAGEM DE LISTA VAZIA -->
+
+        <TextView
+            android:id="@+id/tvListaVazia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:text="Nenhuma vacina cadastrada"
+            android:textColor="@color/texto_secundario"
+            android:textSize="18sp"
+            android:visibility="gone" />
+
+        <!-- LISTAGEM DE VACINAS -->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvVacinas"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="8dp" />
+
+        <!-- BOTÃO NOVA VACINA -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNovaVacina"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:text="+ Nova vacina"
+            android:textAllCaps="false"
+            android:textColor="@color/branco"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/verde_petsaude"
+            app:cornerRadius="10dp" />
+
+        <!-- BOTÃO VOLTAR -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVoltar"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:text="Voltar"
+            android:textAllCaps="false"
+            android:textColor="@color/verde_petsaude"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/verde_claro_bg"
+            app:cornerRadius="10dp"
+            app:strokeColor="@color/verde_petsaude"
+            app:strokeWidth="1.5dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
