@@ -1,9 +1,5 @@
 package com.example.petsaude;
 
-public class VacinaValidatorTeste {
-}
-package com.example.petsaude;
-
 import com.example.petsaude.model.Vacina;
 import com.example.petsaude.validator.VacinaValidator;
 import com.example.petsaude.exception.DadosInvalidosException;
