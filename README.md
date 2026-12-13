@@ -174,3 +174,16 @@ Tive algumas dificuldades durante o desenvolvimento, mas consegui realizar as fu
 Curso: Análise e Desenvolvimento de Sistemas.
 
 Projeto acadêmico.
+
+
+
+############
+                                  Instalação no celular   
+
+1 - O aplicativo também pode ser instalado diretamente em um celular Android.
+
+2 - Baixar o arquivo install_petsaude.apk.
+
+3 - Permitir a instalação de fontes desconhecidas, caso seja solicitado.
+
+4 - Instalar e abrir o aplicativo.
