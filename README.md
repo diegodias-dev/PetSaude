@@ -1,5 +1,11 @@
 # PetSaude
 
+ALUNO: Diego Dias de Oliveira
+Desenvolvimento de Sistemas - II Semestre
+Turma: 1016662
+
+
+
 # 🐾 PetSaúde
 
 ## Sobre o projeto
